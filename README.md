@@ -1,6 +1,6 @@
 # Fake News and Fraud Detection
 
-Machine learning internship projects by **Binit Behl**.
+Machine learning projects by **Binit Behl**.
 
 ## 1. Fake News Detection Using NLP
 Classifies news articles as fake or real using TF-IDF features.
